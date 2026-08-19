@@ -1,0 +1,8 @@
+# Never publish source material — this repo holds the built page only.
+*.docx
+*.txt
+*.psd
+*.ai
+*.zip
+Ahmed headshot.jpg
+Wathba Logo*.png
